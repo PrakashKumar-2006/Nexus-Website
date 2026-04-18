@@ -27,3 +27,5 @@ public/apk/*.apk
 *.sw?
 
 .vercel
+
+.vercel

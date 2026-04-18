@@ -19,8 +19,8 @@ import {
 import { AppGalleryStrip, ImageLightbox, PhoneCarousel } from './components/AppShowcase.jsx'
 import { ScrollReveal } from './components/ScrollReveal.jsx'
 
-const APK_PATH = '/apk/app-release.apk'
-const APK_FILENAME = 'app-release.apk'
+const APK_PATH = 'https://drive.google.com/uc?export=download&id=1h8lL1In-9XhSuNjiBW5V69_l4ZUDYMhq'
+const APK_FILENAME = 'SHEildAI.apk'
 
 const SCREENSHOTS = [
   {
@@ -31,22 +31,22 @@ const SCREENSHOTS = [
   {
     src: '/screenshots/dashboard-risk.png',
     title: 'Risk level gauge',
-    caption: 'AI risk score with alerts and location context—predict before you move.',
+    caption: 'Real-time risk assessment with color-coded safety levels and predictive alerts.',
   },
   {
     src: '/screenshots/dashboard-dark.png',
-    title: 'Dark mode',
-    caption: 'Night-friendly UI with the same SOS, routes, and tracking you rely on.',
+    title: 'Dark mode interface',
+    caption: 'Comfortable dark theme with high contrast for night-time visibility.',
   },
   {
     src: '/screenshots/route-planner.png',
-    title: 'Route planner',
-    caption: 'Compare paths with danger scores and tap Navigate on the safest option.',
+    title: 'Safe Route planner',
+    caption: 'AI-powered route optimization avoiding high-risk areas and crime hotspots.',
   },
   {
     src: '/screenshots/community-alerts.png',
     title: 'Community alerts',
-    caption: 'Sentinel network status and emergency requests with one-tap routing.',
+    caption: 'Real-time notifications from nearby users and emergency services.',
   },
   {
     src: '/screenshots/profile.png',
